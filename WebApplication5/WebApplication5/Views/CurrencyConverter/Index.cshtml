@@ -1,0 +1,24 @@
+@{
+    ViewBag.Title = "Currency Converter";
+}
+<h2>Dollar to INR Converter</h2>
+
+@using (Html.BeginForm())
+{
+    <label for="dollar">Dollar Amount:</label>
+    <input type="number" step="0.01" name="dollar" id="dollar" value="@ViewBag.Dollar" required />
+    <input type="submit" value="Convert" />
+}
+
+@if (ViewBag.Result != null)
+{
+    <div>
+        <strong>@ViewBag.Dollar USD = @ViewBag.Result INR</strong>
+    </div>
+}
+@if (ViewBag.Error != null)
+{
+    <div style="color:red;">
+        Error: @ViewBag.Error
+    </div>
+}

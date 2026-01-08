@@ -1,0 +1,1 @@
+<%@ WebService Language="C#" CodeBehind="ArithmeticService.asmx.cs" Class="WebApplication3.ArithmeticService" %>

@@ -1,0 +1,21 @@
+﻿@model WebApplication17.Models.Employee
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+@using (Html.BeginForm("Show_Emp", "Employee", FormMethod.Post))
+{
+    <div>
+        Enter Id=@Html.TextBox("empid")
+    </div>
+    <div>
+        Enter Name=@Html.TextBox("name")
+    </div>
+    <div>
+        Enter Salary=@Html.TextBox("salary")
+    </div>
+    <div><input type="submit" value="Submit"></div>
+}
+
